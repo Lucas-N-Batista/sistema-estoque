@@ -1,0 +1,40 @@
+# Ignorar diretórios de dependências
+/backend/target/
+/backend/.gradle/
+/backend/build/
+/backend/mvnw
+/backend/mvnw.cmd
+/frontend/node_modules/
+/frontend/dist/
+
+# Ignorar arquivos de configuração da IDE (IntelliJ, VS Code, Eclipse)
+.idea/
+.vscode/
+*.iml
+.project
+.classpath
+.settings/
+
+# Ignorar logs e arquivos temporários
+*.log
+*.tmp
+*.bak
+temp/
+tmp/
+
+# Ignorar variáveis de ambiente
+.env
+.env.local
+.env.*.local
+
+# Ignorar arquivos de sistema operacional
+.DS_Store
+Thumbs.db
+
+# Ignorar arquivos de teste (se não quiser subir os resultados de cobertura)
+/backend/coverage/
+/frontend/coverage/
+
+# Ignorar arquivos de banco de dados H2 (se não for em memória)
+*.mv.db
+*.trace.db
